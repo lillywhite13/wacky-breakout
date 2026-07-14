@@ -1,0 +1,2 @@
+PaddleMoveUnitsPerSecond,BallImpulseForce,EasyBallImpulseForce,MediumBallImpulseForce,HardBallImpulseForce,BallLifetime,MinSpawnTimes,EasyMinSpawnTimes,MediumMinSpawnTimes,HardMinSpawnTimes,MaxSpawnTimes,EasyMaxSpawnTimes,MediumMaxSpawnTimes,HardMaxSpawnTimes, BallsLeft,StandardBlock,BonusBlockPoints,EffectBlock,StandardBlockProbability,BonusBlockProbability,FreezerBlockProbability,SpeedupBlockProbability,FreezerEffectDuration,SpeedupEffectDuration,SpeedupFactor
+20,5,5,10,15,10,7,7,5,4,12,12,9,6,5,1,2,5,70,20,5,5,2,3,1.5

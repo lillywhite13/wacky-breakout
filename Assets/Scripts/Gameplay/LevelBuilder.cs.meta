@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: abb6fc8fffe49a245af1f4bbb7eb854d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - paddlePrefab: {instanceID: 0}
+  - standardblockPrefab: {instanceID: 0}
+  - bonusblockPrefab: {instanceID: 0}
+  - effectblockPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
