@@ -17,6 +17,15 @@ Wacky Breakout is a 2D arcade game inspired by the classic Breakout genre. Playe
 This project was created to practice core game development concepts including C# scripting, Unity components, physics, collision detection, scene management, and audio implementation.
 (39 scripts(!), custom prefabs, resources, sprites, streaming assets, scenes)
 
+## Screenshots
+### Main Menu
+!\[Main Menu](Screenshots/main-menu.png)
+### Gameplay
+!\[Gameplay](Screenshots/gameplay.png)
+
+!\[Gameplay](Screenshots/gameplay-demo.gif)
+### Game Over Screen
+!\[Game Over](Screenshots/game-over.png)
 
 
 \## Features
@@ -38,9 +47,9 @@ This project was created to practice core game development concepts including C#
   * Pause Menu
 
 &#x09;- Help Menu with gameplay instructions
-- Difficulty Menu
-- Game Over Screen
 
+* Difficulty Menu
+* Game Over Screen
 * Random and multiple ball spawns (depending on gameplay difficulty chosen)
 
 \- Multiple scenes
@@ -119,7 +128,7 @@ Potential future additions:
 
 This is my first completed Unity game project, super proud of myself, critiques are super welcome, but go easy on me, hahaha.
 A big thank you for the free sounds from freesound.org and background music:
-Umplix, BogartVGM, Trevor Lentz found on opengameart.org 
+Umplix, BogartVGM, Trevor Lentz found on opengameart.org
 
 
 
